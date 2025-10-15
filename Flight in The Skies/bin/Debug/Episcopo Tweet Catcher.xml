@@ -1,0 +1,92 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+EpiscopoTweetCatcher
+</name>
+</assembly>
+<members>
+<member name="P:Episcopo_Tweet_Catcher.My.Resources.Resources.ResourceManager">
+	<summary>
+  Restituisce l'istanza di ResourceManager nella cache utilizzata da questa classe.
+</summary>
+</member><member name="P:Episcopo_Tweet_Catcher.My.Resources.Resources.Culture">
+	<summary>
+  Esegue l'override della proprietà CurrentUICulture del thread corrente per tutte le
+  ricerche di risorse eseguite utilizzando questa classe di risorse fortemente tipizzata.
+</summary>
+</member><member name="P:Episcopo_Tweet_Catcher.My.Resources.Resources.audio">
+	<summary>
+  Cerca una risorsa localizzata di tipo System.IO.UnmanagedMemoryStream simile a System.IO.MemoryStream.
+</summary>
+</member><member name="P:Episcopo_Tweet_Catcher.My.Resources.Resources.clouds">
+	<summary>
+  Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
+</summary>
+</member><member name="P:Episcopo_Tweet_Catcher.My.Resources.Resources.explosion">
+	<summary>
+  Cerca una risorsa localizzata di tipo System.IO.UnmanagedMemoryStream simile a System.IO.MemoryStream.
+</summary>
+</member><member name="P:Episcopo_Tweet_Catcher.My.Resources.Resources.fire">
+	<summary>
+  Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
+</summary>
+</member><member name="P:Episcopo_Tweet_Catcher.My.Resources.Resources.font">
+	<summary>
+  Cerca una risorsa localizzata di tipo System.Byte[].
+</summary>
+</member><member name="P:Episcopo_Tweet_Catcher.My.Resources.Resources.gameover">
+	<summary>
+  Cerca una risorsa localizzata di tipo System.IO.UnmanagedMemoryStream simile a System.IO.MemoryStream.
+</summary>
+</member><member name="P:Episcopo_Tweet_Catcher.My.Resources.Resources.getheart">
+	<summary>
+  Cerca una risorsa localizzata di tipo System.IO.UnmanagedMemoryStream simile a System.IO.MemoryStream.
+</summary>
+</member><member name="P:Episcopo_Tweet_Catcher.My.Resources.Resources.gun">
+	<summary>
+  Cerca una risorsa localizzata di tipo System.IO.UnmanagedMemoryStream simile a System.IO.MemoryStream.
+</summary>
+</member><member name="P:Episcopo_Tweet_Catcher.My.Resources.Resources.heart">
+	<summary>
+  Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
+</summary>
+</member><member name="P:Episcopo_Tweet_Catcher.My.Resources.Resources.istruzioni">
+	<summary>
+  Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
+</summary>
+</member><member name="P:Episcopo_Tweet_Catcher.My.Resources.Resources.lines">
+	<summary>
+  Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
+</summary>
+</member><member name="P:Episcopo_Tweet_Catcher.My.Resources.Resources.logo">
+	<summary>
+  Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
+</summary>
+</member><member name="P:Episcopo_Tweet_Catcher.My.Resources.Resources.missile">
+	<summary>
+  Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
+</summary>
+</member><member name="P:Episcopo_Tweet_Catcher.My.Resources.Resources.plane">
+	<summary>
+  Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
+</summary>
+</member><member name="P:Episcopo_Tweet_Catcher.My.Resources.Resources.punteggi">
+	<summary>
+  Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
+</summary>
+</member><member name="P:Episcopo_Tweet_Catcher.My.Resources.Resources.showheart">
+	<summary>
+  Cerca una risorsa localizzata di tipo System.IO.UnmanagedMemoryStream simile a System.IO.MemoryStream.
+</summary>
+</member><member name="P:Episcopo_Tweet_Catcher.My.Resources.Resources.startgame">
+	<summary>
+  Cerca una risorsa localizzata di tipo System.IO.UnmanagedMemoryStream simile a System.IO.MemoryStream.
+</summary>
+</member><member name="T:Episcopo_Tweet_Catcher.My.Resources.Resources">
+	<summary>
+  Classe di risorse fortemente tipizzata per la ricerca di stringhe localizzate e così via.
+</summary>
+</member>
+</members>
+</doc>
